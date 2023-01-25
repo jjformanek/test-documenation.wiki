@@ -8,6 +8,7 @@ Here is my documentation.
 | blah blah | OK OK | Hello Jello |
 
 
-![ClayJo](https://github.com/jjformanek/test-documenation/blob/main/Clay%20Nation%206358.png)
+![ClayJo](https://github.com/jjformanek/test-documenation/blob/main/__.png)
 
 [contact me](mailto:jjformanek@gmail.com)
+
